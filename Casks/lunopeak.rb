@@ -1,6 +1,6 @@
 cask "lunopeak" do
-  version "2.6.2"
-  sha256 "65129ecaff4ac7e62833b65f06f7f8d03e4fed955a3463122ea1e098eedb7f9a"
+  version "2.6.3"
+  sha256 "e4cf0fb12de518a7a04e0628dd99fd4ba4e69b66d24f98487849a7ba06401dd8"
 
   url "https://github.com/idevtim/lunopeak/releases/download/v#{version}/LunoPeak_#{version}_universal.dmg"
   name "LunoPeak"
