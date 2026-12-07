@@ -1,9 +1,9 @@
 cask "lunodb" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.16.0"
-  sha256 arm:   "32e5ef18aeda5f09454555e61471647edf256ca80d160d8912cfeb1359dfa10f",
-         intel: "9b8898e8a16c3efe22e0a3861e3c157187b65f9671592c50595f5508cde1f26a"
+  version "2.16.1"
+  sha256 arm:   "f4cf84fecd48f028e3a7daf2215f1c85bc8d7a399faac048f595db8985d954fd",
+         intel: "2e74adb7d5fa2789c486baddb5941dde29386db36a60e853c26259afe8a63ae9"
 
   url "https://github.com/lunodb/lunodb/releases/download/v#{version}/LunoDB-#{version}-#{arch}.dmg",
       verified: "github.com/lunodb/lunodb/"
