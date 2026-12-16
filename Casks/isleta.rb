@@ -1,6 +1,6 @@
 cask "isleta" do
-  version "2.9.1"
-  sha256 "071a0eb6a37d5ac3fe6fa56ee81d60210d882ddcbf680411211c567891de7d3b"
+  version "2.9.2"
+  sha256 "141a4b9280a14c7f9058bf8f2ff1659db87495a804b82075d515f1626b444f0f"
 
   url "https://github.com/idevtim/isleta/releases/download/v#{version}/Isleta-#{version}.zip"
   name "Isleta"
